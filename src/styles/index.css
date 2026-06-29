@@ -1,0 +1,9 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background: #050505;
+  color: #fff;
+}
